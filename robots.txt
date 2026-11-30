@@ -1,0 +1,5 @@
+# Domaine provisoire : remplacer https://www.example.com par le vrai domaine (voir README.md)
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml

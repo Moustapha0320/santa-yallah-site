@@ -1,0 +1,3 @@
+Déposez ici les vraies photos (JPG, PNG ou WebP, 2000 px de large minimum),
+nommées exactement comme dans IMAGES-A-FOURNIR.md (ex. 01-hero-bananeraie.jpg),
+puis lancez depuis la racine du site :  python3 tools/optimize_images.py

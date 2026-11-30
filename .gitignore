@@ -1,0 +1,12 @@
+# Images générées par IA, retirées du site : archive locale, à ne pas publier
+_images-ia-archive/
+
+# Photos mises de côté (licence à vérifier) : ni publiées ni déployées
+_a-verifier/
+
+# Vercel (lien local au projet)
+.vercel/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
