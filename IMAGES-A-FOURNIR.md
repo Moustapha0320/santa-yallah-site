@@ -6,7 +6,7 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 
 ## État d'avancement (30/11/2026)
 
-**15 images en place**, sur 25 emplacements.
+**16 images en place**, sur 25 emplacements.
 
 **Galerie masquée** depuis le 30/11/2026, faute de photos : la section, et ses liens dans le menu et le pied de page, sont cachés mais toujours dans le code. Les cases 19 à 25 ne sont donc plus visibles, y compris la case 19, déjà remplie. Pour la réafficher : retirer l'attribut `hidden` de la section `#galerie` (`#gallery` en anglais) et décommenter les deux liens « Galerie » de chaque page.
 
@@ -17,7 +17,8 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 - **Mûrissement, étape 9 de la frise (n° 12)** : reprend l'image IA de la n° 16 (cageots de bananes en chambre ventilée), à la demande du propriétaire du site le 30/11/2026. La photo précédente (couloir de chambres de mûrissement en Finlande, CC BY 4.0) n'est plus utilisée et son crédit a été retiré. La même image apparaît donc deux fois : étape 9 de la frise et bloc Équipements.
 - **Galerie, case 19** : rangées de bananiers, image **générée par IA** fournie par le propriétaire du site le 30/11/2026. Le fichier reçu faisait 8736 × 4896 px, mais c'est une image d'environ 2200 px agrandie artificiellement (×4). Elle a été ramenée à 2560 px, sans perte de détail.
 - **Production (n° 03)** : la vraie photo du Zimbabwe déjà utilisée à l'étape 11 de la frise (domaine public), avec un autre cadrage, serré sur le chargement, sans le logo du camion. Elle apparaît donc deux fois dans la section Production. Sa légende (texte du client, « Récolte, lavage, tri, calibrage, emballage et distribution ») n'est que partiellement illustrée : on y voit la récolte et son chargement.
-- **8 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 11, 14 et 15 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Finlande…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
+- **9 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 11, 14, 15 et 17 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Nigeria…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
+- **Chaîne du froid, bloc Équipements (n° 17)** : ajoutée le 30/11/2026. Trois camions frigorifiques neufs garés à l'usine Senbus de Thiès (Sénégal), photo de Mouha.ibs sur Wikimedia Commons (CC BY-SA 4.0), recadrée en 3:2. Ni plaque, ni personne, ni nom d'entreprise sur les caisses ; seuls les logos des fabricants (HOWO, Carrier) sont visibles. Ce ne sont pas les camions de Santa Yallah : le texte alternatif reste neutre. Elle n'a pas été reprise pour la n° 13, pour éviter la même photo deux fois sur la page.
 
 ### Tailles des photos en place
 
@@ -40,6 +41,7 @@ Toutes atteignent la largeur minimale, sauf les images générées par IA : le h
 | 12 | `12-frise-murissement.jpg` (IA, copie de la n° 16) | **1672 × 941** | 1600 × 1067 | 38 / 111 / 160 Ko |
 | 14 | `14-frise-marches.jpg` | 4821 × 3214 | 1600 × 1067 | 35 / 95 / 162 Ko |
 | 15 | `15-equipements-irrigation-solaire.jpg` | 5114 × 3409 | 2000 × 1333 | 51 / 186 / 364 Ko |
+| 17 | `17-equipements-chaine-du-froid.jpg` | 3264 × 2176 | 2000 × 1333 | 22 / 55 / 100 Ko |
 
 Les n° 05 et 07 sont parmi les plus lourdes : le grain du sol se compresse mal.
 
@@ -49,7 +51,6 @@ Les n° 05 et 07 sont parmi les plus lourdes : le grain du sol se compresse mal.
 |---|---|---|---|---|
 | 10 | `10-frise-recolte.jpg` | 3:2 | 1600 × 1067 | Indispensable |
 | 13 | `13-frise-chaine-du-froid.jpg` | 3:2 | 1600 × 1067 | Indispensable |
-| 17 | `17-equipements-chaine-du-froid.jpg` | 3:2 | 2000 × 1333 | Indispensable |
 | 18 | `18-equipe.jpg` | 3:2 | 2000 × 1333 | Indispensable (photo réelle) |
 | 20 à 25 | `20-galerie-…` à `25-galerie-…` | 3:2 | 2000 × 1333 | Facultatives |
 
@@ -147,7 +148,7 @@ Colonne « Peut servir ailleurs ? » : la même photo peut être déposée une s
 | 14 | `14-frise-marches.jpg` | Doreen Hove (USAID) | [Wikimedia Commons : Banana farmers, Zimbabwe](https://commons.wikimedia.org/wiki/File:Banana_farmers,_Zimbabwe_(39695820082).jpg) | Domaine public (œuvre du gouvernement américain). Recadrée pour retirer le logo d'une entreprise sur le camion. Illustration : agriculteurs du Zimbabwe, pas l'équipe Santa Yallah. |
 | 15 | `15-equipements-irrigation-solaire.jpg` | SMMIMAGES | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SOLAR_POWER_IRRIGATION_RICE_FARMING.jpg) | CC BY-SA 4.0 — recadrée. Nigeria ; rizière, pas une bananeraie. |
 | 16 | `16-equipements-murissement.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Pas de licence tierce. 1672 × 941 px. |
-| 17 | `17-equipements-chaine-du-froid.jpg` | | | |
+| 17 | `17-equipements-chaine-du-froid.jpg` | Mouha.ibs | [Wikimedia Commons : Montage de camion frigo](https://commons.wikimedia.org/wiki/File:Montage_de_camion_frigo.jpg) | CC BY-SA 4.0 — recadrée en 3:2 (3264 × 2176). Camions frigorifiques neufs à l'usine Senbus de Thiès (Sénégal), 2020. Pas les camions de Santa Yallah. |
 | 18 | `18-equipe.jpg` | | | |
 | 19 | `19-galerie-bananeraie.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Rangées de bananiers. Pas de licence tierce. Reçue en 8736 × 4896 (agrandie ×4), ramenée à 2560 px. |
 | 20 | `20-galerie-pepiniere.jpg` | | | |
