@@ -36,7 +36,7 @@ Le site est **100 % statique** : HTML, CSS et JavaScript, sans framework ni éta
 /_images-ia-archive/      Images générées par IA retirées du site (archive locale, à ne pas publier)
 ```
 
-Sections de la page, dans l'ordre : Accueil · Présentation · Engagements et valeurs · Production (avec la frise interactive) · Équipements · Offres · Équipe · Galerie · Partenaires · Contact · pied de page.
+Sections de la page, dans l'ordre : Accueil · Présentation · Engagements et valeurs · Production (avec la frise interactive) · Équipements · Offres · Équipe · Galerie (masquée pour l'instant, faute de photos) · Partenaires · Contact · pied de page.
 
 ---
 
@@ -179,8 +179,9 @@ find . -name "*.bak" -delete
 
 | Élément | État | Où le changer |
 |---|---|---|
-| **Photos** | **15 images sur 25 en place** : cinq images générées par IA (hero, présentation, irrigation de l'étape 4, mûrissement — utilisée à la fois dans la frise et dans Équipements —, case 19 de la galerie), la photo du Zimbabwe reprise pour la production (n° 03), plus 8 photos d'illustration libres de droits venant de Wikimedia Commons, dans la frise et le bloc irrigation solaire. Les 10 autres emplacements affichent un bloc neutre avec le nom du fichier attendu : récolte, chaîne du froid (×2), équipe et 6 cases de la galerie. Les images IA d'avant sont dans `_images-ia-archive/`. | Voir IMAGES-A-FOURNIR.md (état d'avancement), puis `img/src/` et `python3 tools/optimize_images.py` |
+| **Photos** | **15 images sur 25 en place** : cinq images générées par IA (hero, présentation, irrigation de l'étape 4, mûrissement — utilisée à la fois dans la frise et dans Équipements —, case 19 de la galerie), la photo du Zimbabwe reprise pour la production (n° 03), plus 8 photos d'illustration libres de droits venant de Wikimedia Commons, dans la frise et le bloc irrigation solaire. Les 10 autres emplacements affichent un bloc neutre avec le nom du fichier attendu : récolte, chaîne du froid (×2), équipe et 6 cases de la galerie (masquée). Les images IA d'avant sont dans `_images-ia-archive/`. | Voir IMAGES-A-FOURNIR.md (état d'avancement), puis `img/src/` et `python3 tools/optimize_images.py` |
 | **Image du hero** | Image **générée par IA**, fournie par le propriétaire du site (exception assumée à la règle « pas d'IA »). Elle fait 1672 px de large, sous les 2400 px conseillés. À remplacer de préférence par une vraie photo de la bananeraie. Son cadrage se règle avec `object-position` (règle `.hero-media img`). | `img/src/01-hero-bananeraie.jpg` puis le script |
+| **Galerie** | **Masquée** faute de photos : attribut `hidden` sur la section, liens « Galerie » du menu et du pied de page mis en commentaire. Pour la réafficher, retirer `hidden` et décommenter ces liens dans les deux pages. | `index.html` et `en/index.html` |
 | **Domaine** | `https://www.example.com` | Voir « Remplacer le domaine provisoire » |
 | **Crédits photos** | **Actifs** dans le pied de page : ils sont obligatoires pour les licences CC BY et CC BY-SA. Mettez-les à jour à chaque photo ajoutée ou retirée. | Bloc `photo-credits` de `index.html` et `en/index.html`, registre dans IMAGES-A-FOURNIR.md |
 

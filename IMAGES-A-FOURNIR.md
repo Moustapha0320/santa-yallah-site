@@ -8,6 +8,8 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 
 **15 images en place**, sur 25 emplacements.
 
+**Galerie masquée** depuis le 30/11/2026, faute de photos : la section, et ses liens dans le menu et le pied de page, sont cachés mais toujours dans le code. Les cases 19 à 25 ne sont donc plus visibles, y compris la case 19, déjà remplie. Pour la réafficher : retirer l'attribut `hidden` de la section `#galerie` (`#gallery` en anglais) et décommenter les deux liens « Galerie » de chaque page.
+
 - **Hero (n° 01)** : image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. C'est une **exception assumée** à la règle « pas d'image IA » de la checklist. Elle est sous la taille conseillée (1672 px au lieu de 2400), donc à remplacer de préférence par une vraie photo de la bananeraie du client.
 - **Présentation (n° 02)** : image **générée par IA**, fournie par le propriétaire du site le 30/11/2026 (même exception que le hero). Sa légende a été changée le 30/11/2026, à la demande du propriétaire du site : « Pépinière · vitroplants de bananiers » (au lieu de « Pépinière sous serre… »), pour correspondre à l'image, qui ne montre pas de serre.
 - **Mûrissement (n° 16)** : cageots ajourés de bananes vertes dans une chambre ventilée. Image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. Elle évoque plutôt l'intérieur d'un conteneur frigorifique (plancher strié), mais correspond à la légende du client « Chambre de mûrissement · cageots ventilés ».
