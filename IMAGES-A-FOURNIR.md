@@ -6,19 +6,20 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 
 ## État d'avancement (30/11/2026)
 
-**14 images en place**, sur 25 emplacements.
+**15 images en place**, sur 25 emplacements.
 
 - **Hero (n° 01)** : image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. C'est une **exception assumée** à la règle « pas d'image IA » de la checklist. Elle est sous la taille conseillée (1672 px au lieu de 2400), donc à remplacer de préférence par une vraie photo de la bananeraie du client.
 - **Présentation (n° 02)** : image **générée par IA**, fournie par le propriétaire du site le 30/11/2026 (même exception que le hero). Sa légende a été changée le 30/11/2026, à la demande du propriétaire du site : « Pépinière · vitroplants de bananiers » (au lieu de « Pépinière sous serre… »), pour correspondre à l'image, qui ne montre pas de serre.
 - **Mûrissement (n° 16)** : cageots ajourés de bananes vertes dans une chambre ventilée. Image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. Elle évoque plutôt l'intérieur d'un conteneur frigorifique (plancher strié), mais correspond à la légende du client « Chambre de mûrissement · cageots ventilés ».
-- **Irrigation et fertilisation (n° 07)** : **emplacement neutre** depuis le 30/11/2026. La photo proposée (jeunes bananiers entourés d'une boucle de goutte-à-goutte) a une **source et une licence inconnues**. Elle est mise de côté dans `_a-verifier/` (hors dépôt, non publiée) jusqu'à confirmation. Son texte alternatif est déjà prêt dans l'emplacement (`data-alt-text`). L'ancienne photo (Inde, CC BY-SA) n'est plus utilisée.
+- **Irrigation et fertilisation (n° 07)** : rangée de bananiers arrosée par des micro-asperseurs, dans une terre rouge. Image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. Elle remplace la photo de source inconnue, qui n'est plus nécessaire (elle reste dans `_a-verifier/`, hors dépôt).
+- **Mûrissement, étape 9 de la frise (n° 12)** : reprend l'image IA de la n° 16 (cageots de bananes en chambre ventilée), à la demande du propriétaire du site le 30/11/2026. La photo précédente (couloir de chambres de mûrissement en Finlande, CC BY 4.0) n'est plus utilisée et son crédit a été retiré. La même image apparaît donc deux fois : étape 9 de la frise et bloc Équipements.
 - **Galerie, case 19** : rangées de bananiers, image **générée par IA** fournie par le propriétaire du site le 30/11/2026. Le fichier reçu faisait 8736 × 4896 px, mais c'est une image d'environ 2200 px agrandie artificiellement (×4). Elle a été ramenée à 2560 px, sans perte de détail.
 - **Production (n° 03)** : la vraie photo du Zimbabwe déjà utilisée à l'étape 11 de la frise (domaine public), avec un autre cadrage, serré sur le chargement, sans le logo du camion. Elle apparaît donc deux fois dans la section Production. Sa légende (texte du client, « Récolte, lavage, tri, calibrage, emballage et distribution ») n'est que partiellement illustrée : on y voit la récolte et son chargement.
-- **9 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 11, 12, 14 et 15 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Finlande…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
+- **8 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 11, 14 et 15 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Finlande…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
 
 ### Tailles des photos en place
 
-Toutes atteignent la largeur minimale, sauf trois images générées par IA : le hero (n° 01), la présentation (n° 02) et le mûrissement (n° 16). Le poids est celui des versions WebP générées par le script : le navigateur ne charge que la version adaptée à l'écran.
+Toutes atteignent la largeur minimale, sauf les images générées par IA : le hero (n° 01), la présentation (n° 02), l'irrigation (n° 07) et le mûrissement (n° 12 et 16). Le poids est celui des versions WebP générées par le script : le navigateur ne charge que la version adaptée à l'écran.
 
 | N° | Fichier | Taille (px) | Minimum demandé | WebP 640 / 1280 / 1920 |
 |---|---|---|---|---|
@@ -31,9 +32,10 @@ Toutes atteignent la largeur minimale, sauf trois images générées par IA : le
 | 05 | `05-frise-preparation-terrain.jpg` | 1761 × 1174 | 1600 × 1067 | 81 / 284 / 522 Ko (la plus grande version reste à 1761 px) |
 | 06 | `06-frise-plantation.jpg` | 3024 × 2016 | 1600 × 1067 | 42 / 112 / 191 Ko |
 | 08 | `08-frise-entretien.jpg` | 6000 × 4000 | 1600 × 1067 | 66 / 207 / 387 Ko |
+| 07 | `07-frise-irrigation.jpg` (IA) | **1462 × 1076** (≈ 4:3) | 1600 × 1067 | 86 / 245 / 297 Ko (un peu sous le minimum, suffisant pour la frise) |
 | 09 | `09-frise-soin-regimes.jpg` | 2388 × 1592 | 1600 × 1067 | 30 / 77 / 138 Ko |
 | 11 | `11-frise-lavage-tri-emballage.jpg` | 3872 × 2581 | 1600 × 1067 | 25 / 59 / 100 Ko |
-| 12 | `12-frise-murissement.jpg` | 3072 × 2048 | 1600 × 1067 | 11 / 34 / 67 Ko |
+| 12 | `12-frise-murissement.jpg` (IA, copie de la n° 16) | **1672 × 941** | 1600 × 1067 | 38 / 111 / 160 Ko |
 | 14 | `14-frise-marches.jpg` | 4821 × 3214 | 1600 × 1067 | 35 / 95 / 162 Ko |
 | 15 | `15-equipements-irrigation-solaire.jpg` | 5114 × 3409 | 2000 × 1333 | 51 / 186 / 364 Ko |
 
@@ -43,7 +45,6 @@ Les n° 05 et 07 sont parmi les plus lourdes : le grain du sol se compresse mal.
 
 | N° | Fichier | Ratio | Taille minimale (px) | Statut |
 |---|---|---|---|---|
-| 07 | `07-frise-irrigation.jpg` | 3:2 | 1600 × 1067 | Indispensable (photo en attente de vérification) |
 | 10 | `10-frise-recolte.jpg` | 3:2 | 1600 × 1067 | Indispensable |
 | 13 | `13-frise-chaine-du-froid.jpg` | 3:2 | 1600 × 1067 | Indispensable |
 | 17 | `17-equipements-chaine-du-froid.jpg` | 3:2 | 2000 × 1333 | Indispensable |
@@ -52,7 +53,7 @@ Les n° 05 et 07 sont parmi les plus lourdes : le grain du sol se compresse mal.
 
 La n° 18 (équipe) doit venir du client. Les n° 01, 02 et 03 gagneraient aussi à être remplacées par de vraies photos de l'exploitation. Idéalement, le hero (n° 01) aussi : une vraie photo de sa bananeraie, en 16:9, d'au moins 2400 × 1350 px.
 
-**À remplacer dès que possible par de vraies photos de l'exploitation :** la n° 12, un couloir de chambres de mûrissement sans bananes visibles, et la n° 15, une rizière et non une bananeraie.
+**À remplacer dès que possible par de vraies photos de l'exploitation :** la n° 15, une rizière et non une bananeraie.
 
 ## Comment livrer les photos
 
@@ -134,12 +135,12 @@ Colonne « Peut servir ailleurs ? » : la même photo peut être déposée une s
 | 04 | `04-frise-vitroplants.jpg` | Sanu N | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Banana_seedlings_by_tissue_culture.jpg) | CC BY-SA 4.0 — recadrée. Kerala (Inde). |
 | 05 | `05-frise-preparation-terrain.jpg` | abhiriksh | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drip_irrigation_work_in_a_farm_1.jpg) | CC BY-SA 3.0 — recadrée (ombre du photographe retirée). Inde. Seulement 1761 px de large. |
 | 06 | `06-frise-plantation.jpg` | Seydou221 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bananier_002.jpg) | CC BY-SA 4.0 — recadrée. Sénégal, 2025 (Wiki Loves Africa). |
-| 07 | `07-frise-irrigation.jpg` | — | — | En attente : photo mise de côté dans `_a-verifier/`, source et licence à confirmer. |
+| 07 | `07-frise-irrigation.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Pas de licence tierce. 1462 × 1076 px. |
 | 08 | `08-frise-entretien.jpg` | USAID Biodiversity & Forestry | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_(Uganda;_International_Gorilla_Conservation_Program)_(38483911740).jpg) | Domaine public (gouvernement américain). Ouganda. Bananeraie sans action d'entretien visible. |
 | 09 | `09-frise-soin-regimes.jpg` | Fairsing | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BananasBlueBagStLucia.jpg) | Domaine public — recadrée. Sainte-Lucie. |
 | 10 | `10-frise-recolte.jpg` | | | |
 | 11 | `11-frise-lavage-tri-emballage.jpg` | AlejandroLinaresGarcia | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PackingBananas05.JPG) | CC BY-SA 3.0 — recadrée. Veracruz (Mexique). |
-| 12 | `12-frise-murissement.jpg` | Antti Leppänen | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keran_Hallit_banana_ripening_rooms_01.jpg) | CC BY 4.0 — recadrée. Espoo (Finlande). Couloir, bananes non visibles : à remplacer si possible. |
+| 12 | `12-frise-murissement.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Copie de la n° 16. Pas de licence tierce. 1672 × 941 px. |
 | 13 | `13-frise-chaine-du-froid.jpg` | | | |
 | 14 | `14-frise-marches.jpg` | Doreen Hove (USAID) | [Wikimedia Commons : Banana farmers, Zimbabwe](https://commons.wikimedia.org/wiki/File:Banana_farmers,_Zimbabwe_(39695820082).jpg) | Domaine public (œuvre du gouvernement américain). Recadrée pour retirer le logo d'une entreprise sur le camion. Illustration : agriculteurs du Zimbabwe, pas l'équipe Santa Yallah. |
 | 15 | `15-equipements-irrigation-solaire.jpg` | SMMIMAGES | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SOLAR_POWER_IRRIGATION_RICE_FARMING.jpg) | CC BY-SA 4.0 — recadrée. Nigeria ; rizière, pas une bananeraie. |
