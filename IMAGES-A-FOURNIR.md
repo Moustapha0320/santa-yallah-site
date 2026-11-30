@@ -6,7 +6,7 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 
 ## État d'avancement (30/11/2026)
 
-**16 images en place**, sur 25 emplacements.
+**17 images en place**, sur 25 emplacements.
 
 **Galerie masquée** depuis le 30/11/2026, faute de photos : la section, et ses liens dans le menu et le pied de page, sont cachés mais toujours dans le code. Les cases 19 à 25 ne sont donc plus visibles, y compris la case 19, déjà remplie. Pour la réafficher : retirer l'attribut `hidden` de la section `#galerie` (`#gallery` en anglais) et décommenter les deux liens « Galerie » de chaque page.
 
@@ -17,7 +17,8 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 - **Mûrissement, étape 9 de la frise (n° 12)** : reprend l'image IA de la n° 16 (cageots de bananes en chambre ventilée), à la demande du propriétaire du site le 30/11/2026. La photo précédente (couloir de chambres de mûrissement en Finlande, CC BY 4.0) n'est plus utilisée et son crédit a été retiré. La même image apparaît donc deux fois : étape 9 de la frise et bloc Équipements.
 - **Galerie, case 19** : rangées de bananiers, image **générée par IA** fournie par le propriétaire du site le 30/11/2026. Le fichier reçu faisait 8736 × 4896 px, mais c'est une image d'environ 2200 px agrandie artificiellement (×4). Elle a été ramenée à 2560 px, sans perte de détail.
 - **Production (n° 03)** : la vraie photo du Zimbabwe déjà utilisée à l'étape 11 de la frise (domaine public), avec un autre cadrage, serré sur le chargement, sans le logo du camion. Elle apparaît donc deux fois dans la section Production. Sa légende (texte du client, « Récolte, lavage, tri, calibrage, emballage et distribution ») n'est que partiellement illustrée : on y voit la récolte et son chargement.
-- **9 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 11, 14, 15 et 17 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Nigeria…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
+- **10 photos libres de droits** trouvées sur Wikimedia Commons : n° 04, 05, 06, 08, 09, 10, 11, 14, 15 et 17 (la même photo du Zimbabwe sert aussi pour la n° 03). Leur auteur et leur licence figurent dans le registre en bas de page et dans la ligne « Crédits photos » du pied de page. Ce sont des **photos d'illustration** prises ailleurs (Sénégal, Inde, Mexique, Ouganda, Zimbabwe, Nigeria…) — sauf la n° 07, remplacée depuis (voir plus bas), et leurs textes alternatifs les décrivent sans prétendre qu'elles montrent l'exploitation Santa Yallah.
+- **Récolte, étape 7 de la frise (n° 10)** : ajoutée le 30/11/2026. Un homme adulte dégage le bananier abattu dans une bananeraie en rangées, le régime coupé posé au sol. Photo d'Emmanuel Ssekaggo sur Wikimedia Commons (CC BY-SA 4.0), prise en Ouganda (banane matooke), recadrée en 3:2. Elle ne fait que 1620 px de large, juste au-dessus du minimum. Une série plus nette existe (« Harvesting matooke from the village garden ») mais le récolteur y paraît mineur : elle a été écartée.
 - **Chaîne du froid, bloc Équipements (n° 17)** : ajoutée le 30/11/2026. Trois camions frigorifiques neufs garés à l'usine Senbus de Thiès (Sénégal), photo de Mouha.ibs sur Wikimedia Commons (CC BY-SA 4.0), recadrée en 3:2. Ni plaque, ni personne, ni nom d'entreprise sur les caisses ; seuls les logos des fabricants (HOWO, Carrier) sont visibles. Ce ne sont pas les camions de Santa Yallah : le texte alternatif reste neutre. Elle n'a pas été reprise pour la n° 13, pour éviter la même photo deux fois sur la page.
 
 ### Tailles des photos en place
@@ -37,19 +38,19 @@ Toutes atteignent la largeur minimale, sauf les images générées par IA : le h
 | 08 | `08-frise-entretien.jpg` | 6000 × 4000 | 1600 × 1067 | 66 / 207 / 387 Ko |
 | 07 | `07-frise-irrigation.jpg` (IA) | **1462 × 1076** (≈ 4:3) | 1600 × 1067 | 86 / 245 / 297 Ko (un peu sous le minimum, suffisant pour la frise) |
 | 09 | `09-frise-soin-regimes.jpg` | 2388 × 1592 | 1600 × 1067 | 30 / 77 / 138 Ko |
+| 10 | `10-frise-recolte.jpg` | 1620 × 1080 | 1600 × 1067 | 89 / 224 / 305 Ko (la plus grande version reste à 1620 px) |
 | 11 | `11-frise-lavage-tri-emballage.jpg` | 3872 × 2581 | 1600 × 1067 | 25 / 59 / 100 Ko |
 | 12 | `12-frise-murissement.jpg` (IA, copie de la n° 16) | **1672 × 941** | 1600 × 1067 | 38 / 111 / 160 Ko |
 | 14 | `14-frise-marches.jpg` | 4821 × 3214 | 1600 × 1067 | 35 / 95 / 162 Ko |
 | 15 | `15-equipements-irrigation-solaire.jpg` | 5114 × 3409 | 2000 × 1333 | 51 / 186 / 364 Ko |
 | 17 | `17-equipements-chaine-du-froid.jpg` | 3264 × 2176 | 2000 × 1333 | 22 / 55 / 100 Ko |
 
-Les n° 05 et 07 sont parmi les plus lourdes : le grain du sol se compresse mal.
+Les n° 05, 07 et 10 sont parmi les plus lourdes : le grain du sol se compresse mal.
 
 ### Encore à fournir, avec leur taille minimale
 
 | N° | Fichier | Ratio | Taille minimale (px) | Statut |
 |---|---|---|---|---|
-| 10 | `10-frise-recolte.jpg` | 3:2 | 1600 × 1067 | Indispensable |
 | 13 | `13-frise-chaine-du-froid.jpg` | 3:2 | 1600 × 1067 | Indispensable |
 | 18 | `18-equipe.jpg` | 3:2 | 2000 × 1333 | Indispensable (photo réelle) |
 | 20 à 25 | `20-galerie-…` à `25-galerie-…` | 3:2 | 2000 × 1333 | Facultatives |
@@ -141,7 +142,7 @@ Colonne « Peut servir ailleurs ? » : la même photo peut être déposée une s
 | 07 | `07-frise-irrigation.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Pas de licence tierce. 1462 × 1076 px. |
 | 08 | `08-frise-entretien.jpg` | USAID Biodiversity & Forestry | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_(Uganda;_International_Gorilla_Conservation_Program)_(38483911740).jpg) | Domaine public (gouvernement américain). Ouganda. Bananeraie sans action d'entretien visible. |
 | 09 | `09-frise-soin-regimes.jpg` | Fairsing | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BananasBlueBagStLucia.jpg) | Domaine public — recadrée. Sainte-Lucie. |
-| 10 | `10-frise-recolte.jpg` | | | |
+| 10 | `10-frise-recolte.jpg` | Emmanuel Ssekaggo | [Wikimedia Commons : Harvesting matooke 01](https://commons.wikimedia.org/wiki/File:Harvesting_matooke_01.jpg) | CC BY-SA 4.0 — recadrée en 3:2 (1620 × 1080). Ouganda, 2025. Illustration : pas l'équipe Santa Yallah. |
 | 11 | `11-frise-lavage-tri-emballage.jpg` | AlejandroLinaresGarcia | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PackingBananas05.JPG) | CC BY-SA 3.0 — recadrée. Veracruz (Mexique). |
 | 12 | `12-frise-murissement.jpg` | Image générée par IA (fournie par le propriétaire du site) | — | Copie de la n° 16. Pas de licence tierce. 1672 × 941 px. |
 | 13 | `13-frise-chaine-du-froid.jpg` | | | |
