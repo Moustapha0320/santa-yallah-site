@@ -8,6 +8,8 @@ Ce document liste **les 26 emplacements d'image** du site. 25 attendent une phot
 
 **18 images en place**, sur 25 emplacements.
 
+**Cadre photo de l'équipe masqué** depuis le 30/11/2026, en attendant une vraie photo de l'équipe (n° 18) : le texte de la section Équipe s'affiche en pleine largeur (présentation à gauche, rôles à droite). Pour le réafficher : déposer `img/src/18-equipe.jpg`, lancer le script, puis retirer l'attribut `hidden` du bloc `.framed` de la section `#equipe` (`#team` en anglais). La mise en page revient seule à deux colonnes texte + photo.
+
 **Galerie masquée** depuis le 30/11/2026, faute de photos : la section, et ses liens dans le menu et le pied de page, sont cachés mais toujours dans le code. Les cases 19 à 25 ne sont donc plus visibles, y compris la case 19, déjà remplie. Pour la réafficher : retirer l'attribut `hidden` de la section `#galerie` (`#gallery` en anglais) et décommenter les deux liens « Galerie » de chaque page.
 
 - **Hero (n° 01)** : image **générée par IA**, fournie par le propriétaire du site le 30/11/2026. C'est une **exception assumée** à la règle « pas d'image IA » de la checklist. Elle est sous la taille conseillée (1672 px au lieu de 2400), donc à remplacer de préférence par une vraie photo de la bananeraie du client.

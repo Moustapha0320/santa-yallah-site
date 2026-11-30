@@ -852,6 +852,21 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; line-height: 1.2; 
   align-items: center;
 }
 .roles { display: flex; flex-direction: column; width: 100%; margin: 0; padding: 0; list-style: none; }
+/* Cadre photo masqué (attribut hidden) en attendant la photo de l'équipe : le texte prend toute la largeur,
+   présentation à gauche et rôles à droite. Se désactive tout seul quand « hidden » est retiré. */
+.team:has(> .framed[hidden]) { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) {
+  .team:has(> .framed[hidden]) .stack {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: clamp(36px, 5.5vw, 80px);
+    row-gap: 18px;
+    align-items: start;
+  }
+  .team:has(> .framed[hidden]) .stack > :not(.roles) { grid-column: 1; }
+  .team:has(> .framed[hidden]) .roles { grid-column: 2; grid-row: 1 / -1; }
+}
 .roles li { padding: 16px 0; border-bottom: 1px solid rgba(255, 255, 255, .14); }
 .roles b { display: block; font-family: var(--display); font-size: 1.1rem; }
 .roles span { color: var(--on-dark-muted); font-size: .97rem; }
